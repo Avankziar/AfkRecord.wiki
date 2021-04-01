@@ -16,7 +16,7 @@ Commands always use characters to describe states. Here follows therefore a list
 |/afkr bypass|Toggles whether to always be counted as not afk.|
 |/afkr convert|Converts old database entries to build 8.|
 |/afkr counttime &lt;days&gt; [player]|Counts all times in a given period.|
-|/afkr counttimeperm &lt;days&gt; &lt;permission&gt;|Counts all players with this permission, colored by active game time and shows their times.|
+|/afkr counttimeperm &lt;days&gt; &lt;permission&gt;|Counts all players with this permission, colored by active game time and shows their times. Equipped with ClickEvent (/afkr counttime) and Hover. **Attention! Command can be executed only once at a time because of its complexity. As long as this command is in execution, no other can execute it.|
 |/afkr getafk|Show all afk players on the network.|
 |/afkr gettime &lt;days&gt; [players]|Sums up and displays the times for the last days.|
 |/afkr time &lt;player&gt;|Displays the total values of the player.|
