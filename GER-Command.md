@@ -16,7 +16,7 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |/afkr bypass|Toggelt ob man immer als nicht afk gezählt wird.|
 |/afkr convert|Konvertiert alte Datenbankeinträge auf Build 8.|
 |/afkr counttime &lt;Tage&gt; [Spieler]|Zählt alle Zeiten in einem bestimmen Zeitraum.|
-|/afkr counttimeperm &lt;Tage&gt; &lt;Permission&gt;|Zählt alle Spieler mit dieser Permission auf, farblich durch die aktive Spielzeit dargestellt und zeigt ihre Zeiten auf.|
+|/afkr counttimeperm &lt;Tage&gt; &lt;Permission&gt;|Zählt alle Spieler mit dieser Permission auf, farblich durch die aktive Spielzeit dargestellt und zeigt ihre Zeiten auf. **Achtung! Befehl kann, wegen seinem Aufwand, nur gleichzeitig einmal ausgeführt werden. Solange dieser Befehl in der Ausführung ist, kann kein anderer diesen ausführen.**|
 |/afkr getafk|Zeigt alle afk Spieler auf dem Netzwerk an.|
 |/afkr gettime &lt;Tage&gt; [Spieler]|Summiert die Zeiten für die letzten Tage auf und zeigt diese an.|
 |/afkr time &lt;Spieler&gt;|Zeigt die Gesamtwerte des Spielers an.|
