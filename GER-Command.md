@@ -24,4 +24,5 @@ Bei Befehlen werden immer Zeichen eingesetzt um Zustände zu beschreiben. Hier f
 |/afkr top onlinetime &lt;Seitenzahl&gt;|Zeigt die Topliste für aktive Spielzeit an, 10 Plätze pro Seite.|
 |/afkr top alltime &lt;Seitenzahl&gt;|Zeigt die Topliste für gesamte Spielzeit an, 10 Plätze pro Seite.|
 |/afkr top afktime &lt;Seitenzahl&gt;|Zeigt die Topliste für inaktive Spielzeit an, 10 Plätze pro Seite.|
+|/afkr vacation [[Spielername] | &lt;&lt;MM.yyyy&gt; &lt;HH:mm&gt;&gt;]|Zeigt entweder an, ob man selbst oder der angegebene Spieler in Urlaub ist oder man setzt sich in den Urlaub. Beispiel: 05.04.2021 15:00 *In Worten der 5. April 2021 Fünfzehn Uhr*|
 |/afk|Toggelt den Afk-Zustand.|
