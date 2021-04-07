@@ -16,3 +16,4 @@ Alle Permissionpfade in der commands.yml starten mit "Bypass."
 |CountTimeOther|afkrecord.cmd.afkrecord.counttime.other|Ermöglicht bei **/afkr counttime** andere Spieler als zusätzliches Argument zu nutzen.|
 |GetTimeOther|afkrecord.cmd.afkrecord.gettime.other|Ermöglicht bei **/afkr gettime** andere Spieler als zusätzliches Argument zu nutzen.|
 |TimeOther|afkrecord.cmd.afkrecord.time.other|Ermöglicht bei **/afkr time** andere Spieler als zusätzliches Argument zu nutzen.|
+|VacationOther|afkrecord.cmd.afkrecord.vacation.other|Ermöglicht bei **/afkr vacation** andere Spieler zu kontrollieren, ob diese im Urlaub sind.|
