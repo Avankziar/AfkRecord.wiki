@@ -12,14 +12,14 @@ Auch ist zu beachten, dass die Placeholder von AFKR nicht in der Cloud von PAPI 
 |%afkrecord_user_lasttimechecked%|Gibt den Zeitpunkt der letzten Überprüfung im Format (dd.MM.yyyy-HH:mm:ss) wieder.|
 |%afkrecord_user_isafk%|Gibt in "Ja" oder "Nein" wieder, ob der Spieler inaktive ist.|
 |%afkrecord_user_isonline%|Gibt in "Ja" oder "Nein" wieder, ob der Spieler online ist.|
-|||
+|**///////////////////////////////////////////////////////**|**///////////////////////////////////////////////////////**|
 |%afkrecord_user_30days_alltime%|Gibt die gesamte Zeit der letzten 30 Tage im Format (Tage h min s) wieder.|
 |%afkrecord_user_365days_alltime%|Gibt die gesamte Zeit der letzten 365 Tage im Format (Tage h min s) wieder.|
 |%afkrecord_user_30days_activitytime%|Gibt die aktive Zeit der letzten 30 Tage im Format (Tage h min s) wieder.|
 |%afkrecord_user_365days_activitytime%|Gibt die aktive Zeit der letzten 365 Tage im Format (Tage h min s) wieder.|
 |%afkrecord_user_30days_afktime%|Gibt die inaktive Zeit der letzten 30 Tage im Format (Tage h min s) wieder.|
 |%afkrecord_user_365days_afktime%|Gibt die inaktive Zeit der letzten 365 Tage im Format (Tage h min s) wieder.|
-|||
+|**///////////////////////////////////////////////////////**|**///////////////////////////////////////////////////////**|
 |%afkrecord_user_toplist_place_alltime%|Gibt den Toplistenplatzt des Spieler im Bereich der gesamten Zeit, als Zahl wieder.|
 |%afkrecord_user_toplist_place_alltime_with_format%|Gibt den Toplistenplatzt des Spieler im Bereich der gesamten Zeit als Zahl mit dem ColorCode der Toplisten der Sprachdatei des Plugins wieder.|
 |%afkrecord_user_toplist_place_activitytime%|Gibt den Toplistenplatzt des Spieler im Bereich der aktiven Zeit, als Zahl wieder.|
