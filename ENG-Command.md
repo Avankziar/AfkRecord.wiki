@@ -24,4 +24,5 @@ Commands always use characters to describe states. Here follows therefore a list
 |/afkr top onlinetime &lt;page count&gt;|Displays the top list for active playing time, 10 places per page.|
 |/afkr top alltime &lt;pagenumber&gt;|Displays the top list for all playing time, 10 places per page.|
 |/afkr top afktime &lt;pagecount&gt;|Displays the toplist for inactive playing time, 10 places per page.|
+|/afkr vacation [[player name] \or/ &lt;&lt;MM.yyyy&gt; &lt;HH:mm&gt;&gt;]|Indicates either if you yourself or the specified player is on vacation or you put yourself on vacation. Example: 05.04.2021 15:00 *In words the 5th of April 2021 Fifteen o'clock*|
 |/afk|Toggles the afk state.|
