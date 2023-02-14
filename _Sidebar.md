@@ -1,7 +1,4 @@
-Home [ENG](https://github.com/Avankziar/AfkRecord/wiki/ENG-Home) [GER](https://github.com/Avankziar/AfkRecord/wiki/GER-Home)
-
-Commands [ENG](https://github.com/Avankziar/AfkRecord/wiki/ENG-Command) [GER](https://github.com/Avankziar/AfkRecord/wiki/GER-Command)
-
-Permission [ENG](https://github.com/Avankziar/AfkRecord/wiki/ENG-Permission) [GER](https://github.com/Avankziar/AfkRecord/wiki/GER-Permission)
-
-Placeholder [ENG](https://github.com/Avankziar/AfkRecord/wiki/ENG-Placeholder) [GER](https://github.com/Avankziar/AfkRecord/wiki/GER-Placeholder)
+Home [[ENG|ENG-Home]] [[GER|GER-Home]]<br>
+Commands [[ENG|ENG-Command]]  [[GER|GER-Command]]<br>
+Permission [[ENG|ENG-Permission]]  [[GER|GER-Permission]]<br>
+Placeholder [[ENG|ENG-PlaceholderAPI]]  [[GER|GER-PlacerholderAPI]]<br>
